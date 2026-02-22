@@ -1,0 +1,22 @@
+{
+    "shah123": {
+        "first_name": "abdul",
+        "last_name": "wahab",
+        "email": "shah@123gmail.com",
+        "password": "shah@123",
+        "address": "b435058286db4976b4f394a8602058f0",
+        "private_key": "40afa2d3302a4ae9bd1513de7603df21"
+    },
+    "ali123": {
+        "username": "ali123",
+        "password": "ali@123",
+        "address": "f58b3c8b9bd549eda21b7f1ea7725de7",
+        "private_key": "e29cb85235994a38bb63788d96ac827f"
+    },
+    "ammar123": {
+        "username": "ammar123",
+        "password": "ammar@123",
+        "address": "c0aa8bae7e034ea1b72644766f7d44a1",
+        "private_key": "17dd47964ba244058b70431f14149d96"
+    }
+}
